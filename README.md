@@ -56,4 +56,4 @@ Fable honored the *substance* of its operator's house style (direct, no hedging,
 
 ## Provenance
 
-The behavioral content is distilled from a forensic study of four Fable 5 sessions building consecutive slices of a production web client: the verbatim transcripts, bash logs, 53 commit messages, and the durable engineering docs Fable authored. Identifying details about the original operator and infrastructure have been removed; the original research citations (which pointed at corpus files not shipped here) have been dropped. What remains is the behavior.
+The behavioral content comes from four working sessions I ran with Fable 5, building consecutive slices of a production web client. I went back through what those sessions produced (the transcripts, bash logs, 53 commit messages, and the engineering docs Fable authored along the way) and pulled out the recurring working habits: how it sequences a task, how it verifies, how it writes a handoff, how it talks while doing it. Identifying details about me and my infrastructure are stripped, and the original citations that pointed at session files not shipped here are gone. What's left is the working style.
